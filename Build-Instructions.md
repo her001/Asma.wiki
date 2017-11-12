@@ -1,5 +1,3 @@
-# Specific Build Instructions
-
 The purpose of this page is to provide more specific steps for installing Asma than what is available on the [README](https://github.com/her001/Asma#installation).
 
 Note that lines beginning with `$` indicate that the command should be run as a normal user and lines beginning with `#` should be run as root.
