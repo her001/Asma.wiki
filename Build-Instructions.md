@@ -1,4 +1,6 @@
-The purpose of this page is to provide more specific steps for installing Asma than what is available on the [README](https://github.com/her001/Asma#installation).
+# This page has been moved to [GitLab](https://gitlab.com/her0/Asma/wikis/build-instructions)
+
+The purpose of this page is to provide more specific steps for installing Asma than what is available on the [README](https://gitlab.com/her0/Asma#installation).
 
 Note that lines beginning with `$` indicate that the command should be run as a normal user and lines beginning with `#` should be run as root.
 
@@ -42,7 +44,7 @@ $ sudo apt-get install git libgtk-3-dev meson steam
 Then continue with the standard installation:
 
 ```
-$ git clone https://github.com/her001/asma.git
+$ git clone https://gitlab.com/her0/asma.git
 $ cd asma
 $ meson builddir
 $ cd builddir
